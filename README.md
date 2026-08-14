@@ -9,6 +9,7 @@ You can click the Preview link to take a look at your changes.
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=BeTure20&label=Profile%20views&color=0e75b6&style=flat" alt="BeTure20
 " />
+  <img src="https://img.shields.io/badge/Open%20to%20Work-brightgreen?style=flat" alt="Open to Work" />
 </p>
 
 ---
@@ -22,6 +23,12 @@ You can click the Preview link to take a look at your changes.
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
 </p>
+
+---
+
+### 🚀 Featured Project
+
+**[ecomapi](https://github.com/BeTure20/ecomapi)** — RESTful e-commerce backend built with Laravel, using Sanctum authentication and resourceful API endpoints for user management.
 
 ---
 
