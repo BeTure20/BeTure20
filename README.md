@@ -26,7 +26,7 @@ You can click the Preview link to take a look at your changes.
 ---
 
 ### 🌱 Currently Learning
-- Advanced Laravel techniques (queues, broadcasting, packages,api)
+- Advanced Laravel techniques (queues, broadcasting, packages, APIs)
 - Clean architecture in Flutter
 - Nuxt.js & Vue 3 Composition API
 - RESTful API design and security
@@ -52,8 +52,7 @@ You can click the Preview link to take a look at your changes.
 ---
 
 ### 📫 Let’s Connect
-- 💼 [LinkedIn](www.linkedin.com/in/gbajuola-oluwafemi-9308ba12a)
-- 🌍 [Portfolio Website]([https://yourwebsite.com](https://twitter.com/Betrue_20))
+- 💼 [LinkedIn](https://www.linkedin.com/in/gbajuola-oluwafemi-9308ba12a)
 - 🐦 [Twitter](https://twitter.com/Betrue_20)
 
 ---
